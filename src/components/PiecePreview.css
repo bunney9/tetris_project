@@ -1,0 +1,36 @@
+.piece-preview {
+  margin-bottom: 20px;
+}
+
+.preview-label {
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: #aaa;
+  text-transform: uppercase;
+}
+
+.preview-grid {
+  display: grid;
+  gap: 2px;
+  padding: 10px;
+  background-color: #1a1a1a;
+  border: 2px solid #333;
+  border-radius: 4px;
+  justify-items: center;
+  align-items: center;
+}
+
+.preview-grid.empty {
+  min-height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.empty-message {
+  color: #666;
+  font-size: 12px;
+}
+
+
